@@ -1,0 +1,27 @@
+@media screen and (max-width: 600px) {
+   .nav ul{
+    display: flex;
+    flex-direction: column;
+    list-style-type: none;
+    gap: 15px;
+}
+.alt{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.ghg{
+    width: 100%;
+}
+.ghg p{
+    color: black;
+    letter-spacing: 1px;
+    font-weight: 400;
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+
+    text-align: center;
+}
+
+}
